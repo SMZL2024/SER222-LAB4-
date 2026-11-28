@@ -1,0 +1,13 @@
+
+# Maven
+/target/
+
+# NetBeans
+/nbproject/private/
+
+# macOS
+.DS_Store
+
+# IDE
+/.idea/
+*.iml
