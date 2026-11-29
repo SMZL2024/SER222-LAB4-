@@ -22,7 +22,6 @@ El sistema está organizado para proporcionar:
 - **Operaciones con distancias:** sumar el recorrido indicado por el usuario, obtener la ruta más corta mediante **Dijkstra** y consultar la **conexión directa** más larga desde un edificio.
 - **Interfaz:** menú de consola con submenús, validación de entradas y opción para volver sin finalizar el programa.
 
-> **Comprobación previa a la entrega:** confirmar que todas estas opciones funcionan con la implementación definitiva de `GrafoPonderado` y `Edificio`. Este README describe el diseño y los requisitos; no sustituye las pruebas de integración.
 
 ## 3. Tecnologías
 
