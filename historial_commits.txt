@@ -1,0 +1,16 @@
+* f5d8aa2 | Samuel Masferrer | 2026-11-30 | Update README with project details and structure
+* 16c22a5 | Samuel Masferrer | 2026-11-30 | Create README.md for project documentation
+*   583cee8 | Samuel Masferrer | 2026-11-30 | Merge pull request #3 from SMZL2024/feat/grafo-y-edificios
+|\  
+* \   8e01631 | Samuel Masferrer | 2026-11-30 | Merge pull request #1 from SMZL2024/feat/algoritmos-y-consola
+|\ \  
+| | | * 5f541a1 | Samuel Masferrer | 2026-11-30 | Merge pull request #2 from SMZL2024/feat/grafo-y-edificios
+| | |/| 
+| |/|/  
+| | * 9c2e433 | Jonathan Steve Mendoza García | 2026-11-29 | feat: implementar grafo ponderado y edificios
+| |/  
+| * 4a47d92 | samuelmasferrer | 2026-11-29 | ResultadoRuta.java agregadp y comentado con secciones principales, listo para pull request
+| * 20a548b | samuelmasferrer | 2026-11-29 | agrego el modulo de serviciosrutas.java al proyecto con comentarios de secciones principales.
+| * e5a9884 | samuelmasferrer | 2026-11-29 | Agrego las funcionalidades de MenuConsola.java dentro del repositorio en mi rama temporal
+|/  
+* 19e672a | samuelmasferrer | 2026-11-29 | chore: inicializacion de scaffolding proyecto java 17 maven desde terminal
